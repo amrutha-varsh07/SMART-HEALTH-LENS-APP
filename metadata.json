@@ -1,0 +1,7 @@
+{
+  "name": "Smart Health Lens",
+  "description": "AI-powered medical report analyzer that simplifies complex lab results for patients with clear explanations and lifestyle guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
